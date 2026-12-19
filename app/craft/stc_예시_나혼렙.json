@@ -1,0 +1,361 @@
+{
+ "name": "[다른 작품 예시] 나 혼자만 레벨업 — 첫 아크 (1~45화)",
+ "scope": "arc",
+ "work": "나 혼자만 레벨업",
+ "by": "Claude 하위 에이전트 (웹 검색·작품 지식) · 작가 미확인",
+ "note": "이중 던전(약 1~10화)부터 전직 퀘스트·이그리트 그림자화(45화)까지를 팬 위키·요약 검색 결과로 배치한 예시이며, 카카오 연재본은 프롤로그가 따로 있어 화수 체계가 자료마다 1~2화씩 어긋날 수 있으므로 1~10화와 '약' 표기 화수는 근사치이고, theme·mid 등 비트 배정은 원작이 명시한 것이 아닌 분석자 해석이다. 한국어판 이름은 원작 표기(이그리트 등)로 맞췄습니다.",
+ "lesson": [
+  "주인공 감정 방향이 거의 1~2화마다 뒤집힌다: 갇힘·배신·압도 같은 고구마가 오면 늦어도 1~2화 안에 역전 사이다가 온다.",
+  "촉매(이중 던전 진입)는 약 2~3화, 2막 진입(플레이어 수락)은 약 10화다. 1막 전체를 '죽음 직전' 한 사건으로 밀어붙여 능력 획득의 값을 먼저 치르게 한다.",
+  "첫 보상 묶음은 11~17화(기적 회복·시스템·첫 단독 보스)이고, 첫 '사람 상대' 사이다는 약 24화(황동석)로, 몬스터 사이다 뒤에 대인 사이다로 강도를 올린다.",
+  "11화에서 벌로 깔아 둔 페널티 존을 42화에서 탈출구로 쓴다: 약 30화 간격의 설정 회수가 클라이맥스 역전의 근거가 된다.",
+  "장기 목표(27화 생명의 신수 제조법)와 다음 빌런(35화 황동수 경고)을 아크 안에서 미리 심어, 아크가 끝나도 다음 결제 동기가 남는다.",
+  "아크 마지막 화는 보상(이그리트 그림자화)이 곧 새 기대(그림자 군단이 얼마나 커질까)로 바뀌는 훅으로 끝난다."
+ ],
+ "src": [
+  "https://en.wikipedia.org/wiki/Solo_Leveling_season_1",
+  "https://solo-leveling.fandom.com/wiki/Chapter_45",
+  "https://solo-leveling.fandom.com/wiki/D-Rank_Dungeon_Arc",
+  "https://solo-leveling.fandom.com/wiki/Reawakening_Arc",
+  "https://solo-leveling.fandom.com/wiki/Instant_Dungeon_Arc",
+  "https://solo-leveling.fandom.com/wiki/Dungeon_%26_Lizards_Arc",
+  "https://solo-leveling.fandom.com/wiki/Yoo_Jinho_Raid_Party_Arc",
+  "https://daddyjim.ai/solo-leveling/manga-chapter/Chapter-8",
+  "https://daddyjim.ai/solo-leveling/manga-chapter/Chapter-9",
+  "https://daddyjim.ai/solo-leveling/manga-chapter/Chapter-11",
+  "https://daddyjim.ai/solo-leveling/manga-chapter/Chapter-26",
+  "https://daddyjim.ai/solo-leveling/manga-chapter/Chapter-27",
+  "https://daddyjim.ai/solo-leveling/arc/Dungeon-and-Prisoners-Arc",
+  "https://daddyjim.ai/solo-leveling/manga-chapter/Chapter-34",
+  "https://daddyjim.ai/solo-leveling/manga-chapter/Chapter-35",
+  "https://daddyjim.ai/solo-leveling/manga-chapter/Chapter-36",
+  "https://daddyjim.ai/solo-leveling/manga-chapter/Chapter-38",
+  "https://daddyjim.ai/solo-leveling/manga-chapter/Chapter-39",
+  "https://daddyjim.ai/solo-leveling/arc/Job-Change-Arc",
+  "https://daddyjim.ai/solo-leveling/manga-chapter/Chapter-41",
+  "https://daddyjim.ai/solo-leveling/manga-chapter/Chapter-42",
+  "https://daddyjim.ai/solo-leveling/manga-chapter/Chapter-43",
+  "https://daddyjim.ai/solo-leveling/manga-chapter/Chapter-44",
+  "https://daddyjim.ai/solo-leveling/manga-chapter",
+  "https://yenpress.com/9781975319434/solo-leveling-vol-1-comic",
+  "https://www.sportskeeda.com/anime/all-solo-leveling-arcs-complete-list-ranked-chronologically",
+  "https://www.sportskeeda.com/anime/solo-leveling-what-elixir-life-sung-jinwoo-s-miracle-potion-explained"
+ ],
+ "cards": [
+  {
+   "row": 0,
+   "ep": "약 1화",
+   "t": "E급 최약체 성진우, 생계 때문에 D급 레이드 공대에 낀다",
+   "beat": "opening",
+   "emo": "+-",
+   "cf": "성진우 >< 자신의 약함 — 생계 vs 생존",
+   "line": "a"
+  },
+  {
+   "row": 0,
+   "ep": "약 1~2화",
+   "t": "힐러 이주희가 진우를 챙기고, 진우는 어머니 병원비 때문에 사냥을 못 그만둔다",
+   "beat": "setup",
+   "emo": "+-",
+   "cf": "성진우 >< 현실 — 위험한 일 vs 가족 부양",
+   "line": "b"
+  },
+  {
+   "row": 0,
+   "ep": "약 2~3화",
+   "t": "보스방 너머 숨은 두 번째 던전(이중 던전) 발견, 공대가 보상을 노려 진입",
+   "beat": "catalyst",
+   "emo": "+-",
+   "cf": "성진우 >< 공대 — 더 큰 보상 vs 알 수 없는 위험",
+   "line": "a"
+  },
+  {
+   "row": 0,
+   "ep": "약 4화",
+   "t": "석상이 움직여 학살 시작, 송치열이 팔을 잃고 신전 계율 해독에 매달린다",
+   "beat": "",
+   "emo": "+-",
+   "cf": "공대 >< 신전 석상 — 규칙을 모르면 죽음",
+   "line": "c"
+  },
+  {
+   "row": 0,
+   "ep": "약 5화",
+   "t": "도망치는 동료들 사이에서 진우가 석상의 규칙을 간파한다",
+   "beat": "theme",
+   "emo": "-+",
+   "cf": "성진우 >< 신전의 계율 — 최약체의 관찰력이 살길",
+   "line": "a"
+  },
+  {
+   "row": 0,
+   "ep": "약 8화",
+   "t": "17명 중 6명 생존, 한 헌터가 계율을 들어 송치열을 제단에 바치자고 한다",
+   "beat": "debate",
+   "emo": "+-",
+   "cf": "성진우 >< 살아남은 헌터 — 동료를 제물로 바칠 것인가",
+   "line": "b"
+  },
+  {
+   "row": 0,
+   "ep": "약 9화",
+   "t": "석상은 시선을 떼면 다가오고, 경고에도 동료들이 하나씩 도주",
+   "beat": "",
+   "emo": "+-",
+   "cf": "성진우 >< 석상 — 버틸 것인가 달아날 것인가",
+   "line": "a"
+  },
+  {
+   "row": 1,
+   "ep": "약 10화",
+   "t": "홀로 남은 진우가 죽기 직전 '플레이어' 자격 제안을 수락",
+   "beat": "b2",
+   "emo": "-+",
+   "cf": "성진우 >< 시스템 — 죽음 vs 미지의 계약",
+   "line": "a"
+  },
+  {
+   "row": 1,
+   "ep": "11화",
+   "t": "병원에서 깨니 상처가 다 낫고, 자기에게만 보이는 시스템 창이 뜬다",
+   "beat": "",
+   "emo": "-+",
+   "cf": "성진우 >< 협회 판정 — 여전히 약자 취급",
+   "line": "a"
+  },
+  {
+   "row": 1,
+   "ep": "11~12화",
+   "t": "일일 퀘스트를 무시했다가 페널티 존으로 끌려가 독지네 떼에게 쫓긴다",
+   "beat": "",
+   "emo": "+-",
+   "cf": "성진우 >< 시스템 — 따르지 않으면 벌",
+   "line": "a"
+  },
+  {
+   "row": 1,
+   "ep": "약 12화",
+   "t": "매일 퀘스트를 수행하며 레벨업·능력치 분배로 몸이 달라지기 시작",
+   "beat": "",
+   "emo": "-+",
+   "cf": "성진우 >< 어제의 자신 — 노력이 수치로 쌓인다",
+   "line": "a"
+  },
+  {
+   "row": 1,
+   "ep": "13~17화",
+   "t": "인스턴트 던전 열쇠로 합정역 아래 E급 던전을 홀로 돌며 몬스터 무리를 쓸어낸다",
+   "beat": "fun",
+   "emo": "-+",
+   "cf": "성진우 >< 던전 몬스터 — 혼자서 사냥 가능한가",
+   "line": "a"
+  },
+  {
+   "row": 1,
+   "ep": "약 17화",
+   "t": "보스 '푸른 독니의 카사카' 격파 — 레벨 18, 칭호·귀환석·카사카 독 획득",
+   "beat": "",
+   "emo": "-+",
+   "cf": "성진우 >< 카사카 — 첫 보스 단독 처치",
+   "line": "a"
+  },
+  {
+   "row": 1,
+   "ep": "18~22화",
+   "t": "황동석의 C급 공대에 일당으로 합류, 부잣집 신입 유진호와 엮인다",
+   "beat": "bstory",
+   "emo": "-+",
+   "cf": "성진우 >< 유진호 — 의심 vs 신뢰",
+   "line": "b"
+  },
+  {
+   "row": 1,
+   "ep": "약 22~23화",
+   "t": "황동석 일당이 전리품을 노리고 진우·진호를 보스방에 버린다",
+   "beat": "",
+   "emo": "+-",
+   "cf": "성진우 >< 황동석 — 전리품 vs 목숨",
+   "line": "c"
+  },
+  {
+   "row": 1,
+   "ep": "약 23~24화",
+   "t": "진우가 C급 던전 보스 거대 거미를 혼자 쓰러뜨린다",
+   "beat": "",
+   "emo": "-+",
+   "cf": "성진우 >< 던전 보스 — 버려진 E급의 역전",
+   "line": "a"
+  },
+  {
+   "row": 1,
+   "ep": "약 24~25화",
+   "t": "덤벼든 황동석 일당을 역으로 전원 처치 — 첫 '사람 상대' 사이다이자 선을 넘는 순간",
+   "beat": "mid",
+   "emo": "-+",
+   "cf": "성진우 >< 황동석 일당 — 살아남기 vs 살인",
+   "line": "c"
+  },
+  {
+   "row": 2,
+   "ep": "26화",
+   "t": "일일 퀘스트를 넘겨 해내자 히든 퀘스트·열쇠, 곧바로 지옥문지기 케르베로스와 맞닥뜨린다",
+   "beat": "",
+   "emo": "+-",
+   "cf": "성진우 >< 케르베로스 — 보상 앞의 문지기",
+   "line": "a"
+  },
+  {
+   "row": 2,
+   "ep": "27화",
+   "t": "회복·카사카 독 버프로 케르베로스 격파, 악마의 성 열쇠와 생명의 신수 제조법 획득",
+   "beat": "",
+   "emo": "-+",
+   "cf": "성진우 >< 어머니의 병 — 치료의 길이 열린다",
+   "line": "a"
+  },
+  {
+   "row": 2,
+   "ep": "약 28~31화",
+   "t": "협회가 이중 던전 생존자·죄수 헌터로 공대를 꾸리고 B급 감독관 강태식이 붙는다",
+   "beat": "bad",
+   "emo": "+-",
+   "cf": "성진우 >< 협회 공대 — 감시받는 레이드",
+   "line": "c"
+  },
+  {
+   "row": 2,
+   "ep": "32화",
+   "t": "강태식이 동기를 밝히고 부상당한 진우를 압도한다",
+   "beat": "lost",
+   "emo": "+-",
+   "cf": "성진우 >< 강태식 — 상위 랭크 살인자와의 1:1",
+   "line": "c"
+  },
+  {
+   "row": 2,
+   "ep": "33~34화",
+   "t": "진우가 역전해 강태식 처치, '은신' 스킬 획득, 강태식은 다가올 어둠을 경고하고 죽는다",
+   "beat": "",
+   "emo": "-+",
+   "cf": "성진우 >< 강태식 — 숨긴 힘의 첫 대인 공개",
+   "line": "c"
+  },
+  {
+   "row": 2,
+   "ep": "35화",
+   "t": "이주희가 헌터를 그만두며 진우 곁을 떠난다",
+   "beat": "dark",
+   "emo": "+-",
+   "cf": "성진우 >< 이주희 — 지키고 싶은 사람 vs 혼자 가는 길",
+   "line": "b"
+  },
+  {
+   "row": 2,
+   "ep": "35화",
+   "t": "동생 황동석을 잃은 S급 황동수에 대한 경고가 들어온다",
+   "beat": "",
+   "emo": "+-",
+   "cf": "성진우 >< 황동수 — 다음 아크의 복수자",
+   "line": "c"
+  },
+  {
+   "row": 3,
+   "ep": "35화",
+   "t": "진우·진호가 저랭크 공대를 꾸리고, 진호 돈으로 C급 게이트 권리를 산다",
+   "beat": "b3",
+   "emo": "-+",
+   "cf": "성진우 >< 유진호 — 돈과 힘의 동맹",
+   "line": "b"
+  },
+  {
+   "row": 3,
+   "ep": "36화",
+   "t": "백호 길드 안상민 일행이 '소풍' 같은 공대를 목격, 단독 클리어한 진우를 영입하려 한다",
+   "beat": "",
+   "emo": "-+",
+   "cf": "성진우 >< 백호 길드 — 숨긴 실력의 인정",
+   "line": "a"
+  },
+  {
+   "row": 3,
+   "ep": "37화",
+   "t": "레벨 조건 달성으로 전직 퀘스트 알림 — 진우가 도전한다",
+   "beat": "",
+   "emo": "-+",
+   "cf": "성진우 >< 시스템 — 다음 단계로의 문",
+   "line": "a"
+  },
+  {
+   "row": 3,
+   "ep": "38화",
+   "t": "전직 던전: 회복 수단 봉인·출구 차단, 기사·마법사를 뚫고 '피의 이그리트' 앞에 선다",
+   "beat": "finale",
+   "emo": "+-",
+   "cf": "성진우 >< 전직 던전 — 도구 없이 맨몸 시험",
+   "line": "a"
+  },
+  {
+   "row": 3,
+   "ep": "39화",
+   "t": "이그리트가 진우를 일방적으로 몰아붙여 빈사 상태로 만든다",
+   "beat": "",
+   "emo": "+-",
+   "cf": "성진우 >< 이그리트 — 압도적 격차",
+   "line": "c"
+  },
+  {
+   "row": 3,
+   "ep": "40화",
+   "t": "사투 끝에 이그리트 격파, 희귀 장비·스킬 보상 획득",
+   "beat": "",
+   "emo": "-+",
+   "cf": "성진우 >< 이그리트 — 한계 돌파",
+   "line": "c"
+  },
+  {
+   "row": 3,
+   "ep": "41화",
+   "t": "탈진한 진우를 무수한 기사가 포위, 귀환석도 쓸 수 없다",
+   "beat": "",
+   "emo": "+-",
+   "cf": "성진우 >< 기사 대군 — 끝없는 물량",
+   "line": "a"
+  },
+  {
+   "row": 3,
+   "ep": "42화",
+   "t": "잊은 일일 퀘스트 페널티로 사막 페널티 존에 소환돼 회복, 독지네를 발판 삼는다",
+   "beat": "",
+   "emo": "-+",
+   "cf": "성진우 >< 시스템 — 벌이 탈출구가 되다(11화 설정 회수)",
+   "line": "a"
+  },
+  {
+   "row": 3,
+   "ep": "43화",
+   "t": "진아의 잠 못 드는 밤과 진우의 페널티 존 클리어가 교차한다",
+   "beat": "",
+   "emo": "-+",
+   "cf": "성진우 >< 가족 — 기다리는 사람이 있다",
+   "line": "b"
+  },
+  {
+   "row": 3,
+   "ep": "44화",
+   "t": "4시간 반을 버티고 마지막 마법사 셋과 골렘을 베어 전직 완료, 숨겨진 네크로맨서 계열 직업·그림자 군단 수락",
+   "beat": "",
+   "emo": "-+",
+   "cf": "성진우 >< 전직 시험 — 생존 끝의 숨겨진 직업",
+   "line": "a"
+  },
+  {
+   "row": 3,
+   "ep": "45화",
+   "t": "그림자 추출 두 번 실패 뒤 세 번째에 이그리트가 무릎 꿇고 첫 이름 있는 그림자가 된다",
+   "beat": "final",
+   "emo": "-+",
+   "cf": "성진우 >< 이그리트 — 적이 첫 부하로",
+   "line": "b"
+  }
+ ]
+}
